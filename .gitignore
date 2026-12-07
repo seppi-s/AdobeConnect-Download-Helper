@@ -1,0 +1,14 @@
+# Binaries and build output
+adobe-connect
+*.exe
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Downloaded session data
+*.zip
+*.flv
+*.mp4
